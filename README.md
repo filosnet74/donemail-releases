@@ -14,7 +14,7 @@ Get the latest version from the [Releases page](https://github.com/filosnet74/do
 
 DoneMail is signed with an Apple Developer ID and notarized by Apple, so it opens without security warnings. It requires macOS 14 or later.
 
-To update, quit DoneMail, then install the new version over the old one. Your accounts and settings are kept.
+DoneMail checks for updates by itself and offers to install them; you can also choose **DoneMail → Check for Updates…**. Your accounts and settings are kept.
 
 ## Alpha software
 
