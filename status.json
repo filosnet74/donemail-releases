@@ -1,0 +1,7 @@
+{
+  "minimumBuild": 99999,
+  "from": "2027-02-01",
+  "message_it": "Questa versione di prova di DoneMail ha funzionato fino al 31 gennaio. Installa la versione nuova per continuare: account, posta e snooze restano come sono.",
+  "message_en": "This DoneMail test version worked until January 31. Install the new version to continue: your account, mail and snoozes stay as they are.",
+  "url": "https://github.com/filosnet74/donemail-releases/releases/latest"
+}
